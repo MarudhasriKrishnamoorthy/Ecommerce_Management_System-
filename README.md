@@ -1,4 +1,4 @@
-# Ecommerce_Management_System-
+# Ecommerce_Management_System-MySQL
 The E-Commerce Management System is a SQL-based data management project designed to efficiently handle and automate core operations of an online retail platform. This project focuses on structured data storage, advanced querying, and business logic automation to support real-world eCommerce workflows.  
 
 This project focuses on designing a relational database and performing business-driven SQL analytics using an E-commerce dataset. The goal was to model real-world business rules using ER diagrams, constraints, queries, stored procedures, and triggers.
